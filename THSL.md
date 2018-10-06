@@ -23,8 +23,6 @@ So this is pretty simple the number represents the bit width and the `u` prefix 
 
 `byte` and `bool` are just synonyms to uint8.
 
-
-
 #### Floating-points:
 - `float32`
 - `float64`
@@ -36,17 +34,15 @@ As with the integer types the number specifies the bit width.
 - `vec3<T>`
 - `vec4<T>`
 
-`T` specifies the component type.<br/>
-
-Vectors are by default composed of `float32` componets. 
+`T` specifies the component type. Defaults to `float32` if nothing is specified<br/>
 
 #### Matrices:
 - `mat3<T>`
 - `mat4<T>`
 
-`T` specifies the component type.<br/>
+`T` specifies the component type. Defaults to `float32` if nothing is specified<br/>
 
-Matrices are by default composed of `float32` elements.
+
 
 ##### Note:
 > `bool`, `int32`, `uint32` and `float32` are currently the only supported types for shaders. The others will be supported for compute kernels. 
@@ -54,12 +50,13 @@ Matrices are by default composed of `float32` elements.
 #### Misc
 - `void`
 
-`void` is, well.... void.<br/>
+`void` is, well.... void. It has no real use case in a shader other than as a return type.<br/>
 Other things like samplers etc will be a thing later but not now.
 
 ## General Syntax
 
 - `if`
+- `switch`
 - `else`
 - `for`
 - `while`
@@ -70,3 +67,8 @@ Other things like samplers etc will be a thing later but not now.
 It's exactly what you expect so why bother?
 
 - `struct`
+
+A `struct` is just like a struct in C except that it allows member functions.
+
+##### Note:
+> Defining a `struct` within a `struct` is not allowed. This doesn't mean you can't nest structs only that you can't define one within another.
