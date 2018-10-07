@@ -72,3 +72,25 @@ A `struct` is just like a struct in C except that it allows member functions.
 
 ##### Note:
 > Defining a `struct` within a `struct` is not allowed. This doesn't mean you can't nest structs only that you can't define one within another.
+
+## Input/Output Stuff
+
+- `layout`
+- `in`
+- `out`
+- `uniform`
+
+`layout` is used to manually specify the location index for `in` and `out` variables, or the binding and descriptor set for a `uniform` buffer.
+`in` and `out` is used to specify the input and output variables.
+
+##### Example:
+```
+layout (location = 0) in vec4 vertices;
+layout (location = 1) in vec2 texCoords;
+
+layout (location = 0) out vec4 dataToFragmentShader;
+
+layout (binding = 0, set = 0) uniform AUniformBuffer { ... };
+```
+
+Usage of `layout` is optinal, location and binding will be automatically be incremented starting from 0 each time `in`, `out` or `uniform` is used. set is the only thing that wont be incremented. <br/>
