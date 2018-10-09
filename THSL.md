@@ -1,9 +1,19 @@
 # TheHolyShaderLanguage (THSL)
 
+#### Table Of Content:
+- [Introduction](#introduction-)
+- [Data Types](#data-types)
+- [General Syntax](#general-syntax)
+- [Pipeline Layout](#pipeline-layout)
+- [Example](#example-)
+- [Pre-processor](#pre-processor)
+
+## Introduction
+
 THSL is a shader language that shares a similar syntax like C and works pretty much like any other shader language. <br/>
 So what's different from THSL and GLSL? Not much just a few thing here and there that I want.
 
-So let's start from the beginning. Or go straight to the [Example](#Example)
+So let's start from the beginning. Or go straight to the [Example](#example-)
 
 ## Data Types
 
@@ -41,8 +51,6 @@ As with the integer types the number specifies the bit width.
 - `mat4<T>`
 
 `T` specifies the component type. Defaults to `float32` if nothing is specified<br/>
-
-
 
 ##### Note:
 > `bool`, `int32`, `uint32` and `float32` are currently the only supported types for shaders. The others will be supported for compute kernels. 
@@ -87,7 +95,6 @@ This is a list of built in variables that can be assigned to user defined variab
 
 - `THSL_Position` - Used for vertex position output from vertex shader stages. Must be a `vec4<float32>`.
 
-
 ## Example:
 ##### Vertex Shader:
 ```
@@ -109,7 +116,7 @@ void main() {
 }
 ```
 
-##### Fragment Shader: <a name="Example"/>
+##### Fragment Shader:
 ```
 //User defined output, this is the output to the framebuffer.
 layout (location = 0) out vec4 outColor;
@@ -120,5 +127,25 @@ layout (location = 0) in color;
 void main() {
     outColor = color;
 }
-
 ```
+
+## Pre-processor
+The pre-processor is the first thing that runs when compiling, just like in C/C++.
+
+#### Pre-processor directives:
+- `include` - Includes a file into the file that it's used in, basically copy-pasting it.
+- `define` - Defines a new macro.
+- `undef` - Undefines a macro.
+- `if` - Evaluates a statment and runs the directives in that block.
+- `else` - If a previous `if` or `elif` directive evaluates to false, this block runs.
+- `elif` - If a previous `if` or `elif` directive evaluates to false, this block runs if the statment evaluates to true. 
+- `endif` - Ends a `if` block.
+- `defined` - Used in conjunction with `if`, `defined` returns true if a macro is defined otherwise false.
+- `ifdef` - Basically just `if defined` but in a more compact directive.
+- `message` - Prints a message to the log.
+- `error` - Prints a message and aborts compilation.
+
+All pre-processor directives are prfixed with a `#`.
+
+
+
