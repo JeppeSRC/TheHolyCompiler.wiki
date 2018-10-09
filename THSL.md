@@ -48,9 +48,8 @@ As with the integer types the number specifies the bit width.
 > `bool`, `int32`, `uint32` and `float32` are currently the only supported types for shaders. The others will be supported for compute kernels. 
 
 #### Misc
-- `void`
+- `void` - well.... void. It has no real use case in a shader other than as a return type.
 
-`void` is, well.... void. It has no real use case in a shader other than as a return type.<br/>
 Other things like samplers etc will be a thing later but not now.
 
 ## General Syntax
@@ -66,31 +65,60 @@ Other things like samplers etc will be a thing later but not now.
 
 It's exactly what you expect so why bother?
 
-- `struct`
-
-A `struct` is just like a struct in C except that it allows member functions.
+- `struct` - just like a struct in C except that it allows member functions.
 
 ##### Note:
 > Defining a `struct` within a `struct` is not allowed. This doesn't mean you can't nest structs only that you can't define one within another.
 
-## Input/Output Stuff
+## Pipeline Layout
+Describes how to specify the input and output layout of a shader stage.
 
-- `layout`
-- `in`
-- `out`
-- `uniform`
+- `layout` - Manually specifies the location index for `in` and `out` variables, or the binding and descriptor set for a `uniform` buffer.
+- `in` - Specifies that it's an input variable.
+- `out` - Specifies that it's an output variable.
+- `uniform` - Defines a uniform buffer.
 
-`layout` is used to manually specify the location index for `in` and `out` variables, or the binding and descriptor set for a `uniform` buffer.
-`in` and `out` is used to specify the input and output variables.
+##### Note
+> Usage of `layout` is optinal, location and binding will be automatically be incremented starting from 0 each time `in`, `out` or `uniform` is used. set is the only thing that wont be incremented. <br/>
 
-##### Example:
+#### Intrinsics
+
+This is a list of built in variables that can be assigned to user defined variables.
+
+- `THSL_Position` - Used for vertex position output from vertex shader stages. Must be a `vec4<float32>`.
+
+
+## Example:
+##### Vertex Shader:
 ```
-layout (location = 0) in vec4 vertices;
-layout (location = 1) in vec2 texCoords;
+layout (location = 0) in vec4 positions;
+layout (location = 1) in vec2 colors;
 
-layout (location = 0) out vec4 dataToFragmentShader;
+//Output to fragment shader
+layout (location = 0) out vec4 color;
 
-layout (binding = 0, set = 0) uniform AUniformBuffer { ... };
+layout (binding = 0, set = 0) uniform AUniformBuffer { 
+    mat4 MVP;
+};
+
+vec4 pos = THSL_Position;
+
+void main() {
+    pos = MVP * positions;
+    color = colors;
+}
 ```
 
-Usage of `layout` is optinal, location and binding will be automatically be incremented starting from 0 each time `in`, `out` or `uniform` is used. set is the only thing that wont be incremented. <br/>
+##### Fragment Shader:
+```
+//User defined output, this is the output to the framebuffer.
+layout (location = 0) out vec4 outColor;
+
+//Input from vertex shader
+layout (location = 0) in color;
+
+void main() {
+    outColor = color;
+}
+
+```
