@@ -3,7 +3,7 @@
 THSL is a shader language that shares a similar syntax like C and works pretty much like any other shader language. <br/>
 So what's different from THSL and GLSL? Not much just a few thing here and there that I want.
 
-So let's start from the beginning.
+So let's start from the beginning. Or go straight to the [Example](#Example)
 
 ## Data Types
 
@@ -109,7 +109,7 @@ void main() {
 }
 ```
 
-##### Fragment Shader:
+##### Fragment Shader: <a name="Example"/>
 ```
 //User defined output, this is the output to the framebuffer.
 layout (location = 0) out vec4 outColor;
