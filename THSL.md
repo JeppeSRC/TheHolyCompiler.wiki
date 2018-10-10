@@ -57,11 +57,13 @@ As with the integer types the number specifies the bit width.
 
 #### Misc
 - `void` - well.... void. It has no real use case in a shader other than as a return type.
+- `const` - Indicates that something is read-only.
 
 Other things like samplers etc will be a thing later but not now.
 
 ## General Syntax
 
+#### Control-flow Keywords:
 - `if`
 - `switch`
 - `else`
@@ -73,10 +75,60 @@ Other things like samplers etc will be a thing later but not now.
 
 It's exactly what you expect so why bother?
 
+##### Data Structures:
+
 - `struct` - just like a struct in C except that it allows member functions.
 
 ##### Note:
 > Defining a `struct` within a `struct` is not allowed. This doesn't mean you can't nest structs only that you can't define one within another.
+
+## Operators
+
+#### Unary:
+- `++` - Increment.
+- `--` - Decrement.
+- `-` - Negate.
+- `(type)` - Regular C style cast.
+
+#### Ternary:
+- `?:` - The same as in C/C++
+
+#### Bitwise:
+- `&` - And.
+- `|` - Or.
+- `^` - Xor.
+- `~` - Not.
+
+##### Note:
+> Bitwise operators can only be used on integer types.
+
+#### Logical:
+- `&&` - And.
+- `||` - Or.
+- `!` - Not.
+- `==` - Equals.
+- `!=` - Not equals.
+
+##### Note: 
+> May only be used on boolean values. Interger types can be used for boolean operations, where a non zero value indicates true and zero is false.
+
+#### Mathmatical:
+- `>` - Greater than.
+- `<` - Less Than.
+- `>=` - Greater than or equal.
+- `<=` - Less then or equal.
+
+#### Arithmetic:
+- `+` - Addition.
+- `-` - Subtraction.
+- `*` - Multiplication.
+- `\` - Division.
+- `+=` - Addition to a variable.
+- `-=` - Subtraction of a variable.
+- `*=` - Multiplication of a variable.
+- `\=` - Division of a variable.
+---
+
 
 ## Pipeline Layout
 Describes how to specify the input and output layout of a shader stage.
@@ -146,6 +198,4 @@ The pre-processor is the first thing that runs when compiling, just like in C/C+
 - `error` - Prints a message and aborts compilation.
 
 All pre-processor directives are prfixed with a `#`.
-
-
 
