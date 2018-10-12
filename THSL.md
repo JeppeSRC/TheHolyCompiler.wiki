@@ -4,6 +4,7 @@
 - [Introduction](#introduction-)
 - [Data Types](#data-types)
 - [General Syntax](#general-syntax)
+- [Operators](#operators)
 - [Pipeline Layout](#pipeline-layout)
 - [Example](#example-)
 - [Pre-processor](#pre-processor)
@@ -127,8 +128,9 @@ It's exactly what you expect so why bother?
 - `-=` - Subtraction of a variable.
 - `*=` - Multiplication of a variable.
 - `\=` - Division of a variable.
----
 
+<br/>
+Mathmatical and arithmetic operators can be used on all data integer and floating-point data types.
 
 ## Pipeline Layout
 Describes how to specify the input and output layout of a shader stage.
