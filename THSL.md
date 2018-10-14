@@ -130,7 +130,7 @@ It's exactly what you expect so why bother?
 - `\=` - Division of a variable.
 
 <br/>
-Mathmatical and arithmetic operators can be used on all data integer and floating-point data types.
+Mathmatical and arithmetic operators can be used on all integer and floating-point data types.
 
 ## Pipeline Layout
 Describes how to specify the input and output layout of a shader stage.
@@ -199,5 +199,5 @@ The pre-processor is the first thing that runs when compiling, just like in C/C+
 - `message` - Prints a message to the log.
 - `error` - Prints a message and aborts compilation.
 
-All pre-processor directives are prfixed with a `#`.
+All pre-processor directives are prefixed with a `#`.
 
