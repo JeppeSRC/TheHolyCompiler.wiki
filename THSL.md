@@ -91,6 +91,15 @@ It's exactly what you expect so why bother?
 - `-` - Negate.
 - `(type)` - Regular C style cast.
 
+#### Function:
+- `()` - Function call
+
+#### Array:
+- `[]` - Array subscripting
+
+#### Element Selection:
+- `.` - Selects a member element in a [`struct`](#data-structures-)
+
 #### Ternary:
 - `?:` - The same as in C/C++
 
@@ -99,6 +108,8 @@ It's exactly what you expect so why bother?
 - `|` - Or.
 - `^` - Xor.
 - `~` - Not.
+- `<<` - Left shit
+- `>>` - Right shift
 
 ##### Note:
 > Bitwise operators can only be used on integer types.
@@ -123,14 +134,33 @@ It's exactly what you expect so why bother?
 - `+` - Addition.
 - `-` - Subtraction.
 - `*` - Multiplication.
-- `\` - Division.
+- `/` - Division.
 - `+=` - Addition to a variable.
 - `-=` - Subtraction of a variable.
 - `*=` - Multiplication of a variable.
-- `\=` - Division of a variable.
+- `/=` - Division of a variable.
 
 <br/>
-Mathmatical and arithmetic operators can be used on all integer and floating-point data types.
+Mathmatical and arithmetic operators can be used on all integer and floating-point data types. <br/>
+
+##### Operator precedence:
+
+Precedence | Operator                                                                       | Associativity
+ --------- |  -------                                                                       |  -----------
+ 1         | `a++`<br/><br/>`a--`<br/><br/>`a()`<br/><br/>`[]`<br/><br/>`.`                 | Left To Right
+ 2         | `++a`<br/><br/>`--a`<br/><br/>`-a`<br/><br/>`!`<br/><br/>`~`<br/><br/>`(cast)` | Right To Left
+ 3         | `*`<br/><br/>`/`                                                               | Left To Right
+ 4         | `+`<br/><br/>`-`                                                               | Left To Right
+ 5         | `<<`<br/><br/>`>>`                                                             | Left To Right
+ 6         | `<`<br/><br/>`<=`<br/><br/>`>`<br/><br/>`>=`                                   | Left To Right
+ 7         | `==`<br/><br/>`!=`                                                             | Left To Right
+ 8         | `&`                                                                            | Left To Right
+ 9         | `^`                                                                            | Left To Right
+ 10        | `\|`                                                                            | Left To Right
+ 11        | `&&`                                                                           | Left To Right
+ 12        | `\|\|`                                                                           | Left To Right
+ 13        | `?:`                                                                           | Right To Left
+ 14        | `=`<br/><br/>`+=`<br/><br/>`-=`<br/><br/>`*=`<br/><br/>`\=`                    | Right To Left
 
 ## Pipeline Layout
 Describes how to specify the input and output layout of a shader stage.
@@ -190,7 +220,7 @@ The pre-processor is the first thing that runs when compiling, just like in C/C+
 - `include` - Includes a file into the file that it's used in, basically copy-pasting it.
 - `define` - Defines a new macro.
 - `undef` - Undefines a macro.
-- `if` - Evaluates a statment and runs the directives in that block.
+- `if` - Evaluates a statment and runs the directives in that block. All [Mathmatical](#mathmatical-), [Logical](#logical-) and [Bitwise](#bitwise-) operators are supported. [Arithmetic](#arithmetic-) operators(`+`, `-`, `*`, `\`) are supported if used with constants. Example: `#if 1+1 > 0`
 - `else` - If a previous `if` or `elif` directive evaluates to false, this block runs.
 - `elif` - If a previous `if` or `elif` directive evaluates to false, this block runs if the statment evaluates to true. 
 - `endif` - Ends a `if` block.
