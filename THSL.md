@@ -59,6 +59,7 @@ As with the integer types the number specifies the bit width.
 #### Misc
 - `void` - well.... void. It has no real use case in a shader other than as a return type.
 - `const` - Indicates that something is read-only.
+- `&` - Marks a parameter as a reference.
 
 Other things like samplers etc will be a thing later but not now.
 
