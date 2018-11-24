@@ -82,7 +82,7 @@ It's exactly what you expect so why bother?
 - `struct` - just like a struct in C except that it allows member functions.
 
 ##### Note:
-> Defining a `struct` within a `struct` is not allowed. This doesn't mean you can't nest structs only that you can't define one within another.
+> Defining a `struct` within a `struct` is not allowed.
 
 ## Operators
 
