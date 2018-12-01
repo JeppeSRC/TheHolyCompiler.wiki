@@ -207,7 +207,7 @@ void main() {
 layout (location = 0) out vec4 outColor;
 
 //Input from vertex shader
-layout (location = 0) in color;
+layout (location = 0) in vec4 color;
 
 void main() {
     outColor = color;
