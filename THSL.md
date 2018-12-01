@@ -189,7 +189,7 @@ layout (location = 1) in vec2 colors;
 //Output to fragment shader
 layout (location = 0) out vec4 color;
 
-layout (binding = 0, set = 0) uniform AUniformBuffer { 
+layout (binding = 0, set = 0) uniform { 
     mat4 MVP;
 };
 
