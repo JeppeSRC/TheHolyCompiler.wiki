@@ -193,7 +193,7 @@ layout (binding = 0, set = 0) uniform AUniformBuffer {
     mat4 MVP;
 };
 
-vec4 pos = THSL_Position;
+out vec4 pos = THSL_Position;
 
 void main() {
     pos = MVP * positions;
