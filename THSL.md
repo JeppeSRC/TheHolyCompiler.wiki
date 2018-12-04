@@ -54,9 +54,6 @@ As with the integer types the number specifies the bit width.
 `T` specifies the component type. Defaults to `float32` if nothing is specified<br/>
 
 ##### Note:
-> Component type specification is currently UNSUPPORTED!
-
-##### Note:
 > `bool`, `int32`, `uint32` and `float32` are currently the only supported types for shaders. The others will be supported for compute kernels. 
 
 #### Misc
