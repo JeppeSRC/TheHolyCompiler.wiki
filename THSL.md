@@ -81,6 +81,10 @@ It's exactly what you expect so why bother?
 
 - `struct` - just like a struct in C except that it allows member functions.
 
+##### Arrays:
+
+An array is defined like this: `uint8[21] array;`. The type can be any type but void, including user defined structs. The number is the how many elements the array consists of.
+
 ##### Note:
 > Defining a `struct` within a `struct` is not allowed.
 
