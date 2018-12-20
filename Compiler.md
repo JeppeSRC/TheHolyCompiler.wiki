@@ -19,6 +19,7 @@ This is the TheHolyCompiler documentation!
 -   [`/I`](#o-i)
 -   [`/pp`](#o-pp)
 -   [`/out`](#o-out)
+-   [`/f64`](#o-f64)
 
 ##### Options Description:
 
@@ -30,4 +31,5 @@ This is the TheHolyCompiler documentation!
 <a name="o-i"></a>`/I`: Adds a path to the include path. Usage `/I="C:/Amazing/FOlder With Spaces/"`. `""` Can be excluded if the path doesn't contain any spaces.<br/><br/>
 <a name="o-pp"></a>`/pp`: Only runs the preprocessor<br/><br/>
 <a name="o-out"></a>`/out`: Sets the output directory. `/out="C:/Really Nice/Folder/"`<br/><br/>
+<a name="o-f64"></a>`/f64`: Sets default floating-point precision to 64 bits<br/><br/>
 <a name=""></a>``:<br/><br/>

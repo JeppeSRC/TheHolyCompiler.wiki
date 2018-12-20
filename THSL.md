@@ -35,10 +35,11 @@ So this is pretty simple the number represents the bit width and the `u` prefix 
 `byte` and `bool` are just synonyms to uint8.
 
 #### Floating-points:
+- `float`
 - `float32`
 - `float64`
 
-As with the integer types the number specifies the bit width.
+As with the integer types the number specifies the bit width. `float` will be defined to the default floating-point precision.
 
 #### Vectors:
 - `vec2<T>`
