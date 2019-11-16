@@ -97,6 +97,9 @@ An array is defined like this: `uint8[21] array;`. The type can be any type but 
 - `-` - Negate.
 - `(type)` - Regular C style cast.
 
+##### Note
+> `++` and `--` can only be used on scalars.
+
 #### Function:
 - `()` - Function call
 
@@ -149,7 +152,7 @@ An array is defined like this: `uint8[21] array;`. The type can be any type but 
 <br/>
 Mathmatical and arithmetic operators can be used on all integer and floating-point data types. <br/>
 
-##### Operator precedence:
+#### Operator precedence:
 
 Precedence | Operator                                                                       | Associativity
  --------- |  -------                                                                       |  -----------
@@ -162,9 +165,9 @@ Precedence | Operator                                                           
  7         | `==`<br/><br/>`!=`                                                             | Left To Right
  8         | `&`                                                                            | Left To Right
  9         | `^`                                                                            | Left To Right
- 10        | `\|`                                                                            | Left To Right
+ 10        | `\|`                                                                           | Left To Right
  11        | `&&`                                                                           | Left To Right
- 12        | `\|\|`                                                                           | Left To Right
+ 12        | `\|\|`                                                                         | Left To Right
  13        | `?:`                                                                           | Right To Left
  14        | `=`<br/><br/>`+=`<br/><br/>`-=`<br/><br/>`*=`<br/><br/>`\=`                    | Right To Left
 
