@@ -20,6 +20,7 @@ This is the TheHolyCompiler documentation!
 -   [`/pp`](#o-pp)
 -   [`/out`](#o-out)
 -   [`/f64`](#o-f64)
+-   [`/noIMP`](#o-noimp)
 
 ##### Options Description:
 
@@ -32,4 +33,5 @@ This is the TheHolyCompiler documentation!
 <a name="o-pp"></a>`/pp`: Only runs the preprocessor<br/><br/>
 <a name="o-out"></a>`/out`: Sets the output directory. `/out="C:/Really Nice/Folder/"`<br/><br/>
 <a name="o-f64"></a>`/f64`: Sets default floating-point precision to 64 bits<br/><br/>
+<a name="o-noimp"></a>`/noIMP`: Disables implicit conversions<br/><br/>
 <a name=""></a>``:<br/><br/>

@@ -150,7 +150,12 @@ An array is defined like this: `uint8[21] array;`. The type can be any type but 
 - `/=` - Division of a variable.
 
 <br/>
-Mathmatical and arithmetic operators can be used on all integer and floating-point data types. <br/>
+Mathmatical and arithmetic operators can be used on all integer and floating-point data types. Left hand operand determines if operation is signed or unsigned if necessary<br/>
+
+##### Implicit Conversions:
+
+If operands have missmatching types they will be converted to the same type, float has higher priority than bit width.
+Matricies and different component count vectors cannot be converted.
 
 #### Operator precedence:
 
