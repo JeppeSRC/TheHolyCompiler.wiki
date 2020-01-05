@@ -48,11 +48,21 @@ As with the integer types the number specifies the bit width. `float` will be de
 
 `T` specifies the component type. Defaults to `float32` if nothing is specified<br/>
 
+##### Constructor: 
+All parameters must be of the same type as the component type of the vector. Parameters can be vectors or scalars as long as all the parameters combined has the same number of components as the vector to be constructed.
+
+Example: `vec4(vec2, scalar, scalar)`
+
 #### Matrices:
 - `mat3<T>`
 - `mat4<T>`
 
 `T` specifies the component type. Defaults to `float32` if nothing is specified<br/>
+
+##### Constructor:
+All parameters must be vectors with the same amount of rows as the matrix has rows and the same component type.
+
+Example: `mat3(vec3, vec3, vec3)`
 
 ##### Note:
 > `bool`, `int32`, `uint32` and `float32` are currently the only supported types for shaders. The others will be supported for compute kernels. 
