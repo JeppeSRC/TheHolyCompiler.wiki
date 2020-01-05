@@ -22,6 +22,8 @@ This is the TheHolyCompiler documentation!
 -   [`/out`](#o-out)
 -   [`/f64`](#o-f64)
 -   [`/noIMP`](#o-noimp)
+-   [`/vertex`](#o-vertex)
+-   [`/fragment`](#o-fragment)
 
 ##### Options Description:
 
@@ -36,4 +38,6 @@ This is the TheHolyCompiler documentation!
 <a name="o-out"></a>`/out`: Sets the output directory. `/out="C:/Really Nice/Folder/"`<br/><br/>
 <a name="o-f64"></a>`/f64`: Sets default floating-point precision to 64 bits<br/><br/>
 <a name="o-noimp"></a>`/noIMP`: Disables implicit conversions<br/><br/>
+<a name="o-vertex"></a>`/vertex`: Specifies that the shader to be compiled is the vertex shader stage.<br/><br/>
+<a name="o-fragment"></a>`/fragment`: Specifies that the shader to be compiled is the fragment shader stage.<br/><br/>
 <a name=""></a>``:<br/><br/>
