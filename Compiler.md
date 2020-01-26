@@ -24,6 +24,11 @@ This is the TheHolyCompiler documentation!
 -   [`-noIMP`](#o-noimp)
 -   [`-vertex`](#o-vertex)
 -   [`-fragment`](#o-fragment)
+-   [`-float16`](#o-float16)
+-   [`-float64`](#o-float64)
+-   [`-int8`](#o-int8)
+-   [`-int16`](#o-int16)
+-   [`-int64`](#o-int64)
 
 ##### Options Description:
 
@@ -40,4 +45,9 @@ This is the TheHolyCompiler documentation!
 <a name="o-noimp"></a>`-noIMP`: Disables implicit conversions<br/><br/>
 <a name="o-vertex"></a>`-vertex`: Specifies that the shader to be compiled is the vertex shader stage.<br/><br/>
 <a name="o-fragment"></a>`-fragment`: Specifies that the shader to be compiled is the fragment shader stage.<br/><br/>
+<a name="o-float16"></a>`-float16`: Enables 16 bit floating-point precision.<br/><br/>
+<a name="o-float64"></a>`-float64`: Enables 64 bit floating-point precision.<br/><br/>
+<a name="o-int8"></a>`-int8`: Enables 8 bit integers.<br/><br/>
+<a name="o-int16"></a>`-int16`: Enables 16 bit integers.<br/><br/>
+<a name="o-int64"></a>`-int64`: Enables 64 bit integers.<br/><br/>
 <a name=""></a>``:<br/><br/>
