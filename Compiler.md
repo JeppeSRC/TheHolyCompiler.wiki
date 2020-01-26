@@ -20,7 +20,7 @@ This is the TheHolyCompiler documentation!
 -   [`-I`](#o-i)
 -   [`-pp`](#o-pp)
 -   [`-out`](#o-out)
--   [`-f64`](#o-f64)
+-   [`-deffp64`](#o-deffp64)
 -   [`-noIMP`](#o-noimp)
 -   [`-vertex`](#o-vertex)
 -   [`-fragment`](#o-fragment)
@@ -36,7 +36,7 @@ This is the TheHolyCompiler documentation!
 <a name="o-i"></a>`-I`: Adds a path to the include path. Usage `-I="C:/Amazing/FOlder With Spaces/"`. `""` Can be excluded if the path doesn't contain any spaces. Multiple paths can be specified if separated by a comma. Multiple `-I` options can be specified.<br/><br/>
 <a name="o-pp"></a>`-pp`: Only runs the preprocessor<br/><br/>
 <a name="o-out"></a>`-out`: Sets the output directory. `-out="C:/Really Nice/Folder/"`<br/><br/>
-<a name="o-f64"></a>`-f64`: Sets default floating-point precision to 64 bits<br/><br/>
+<a name="o-deffp64"></a>`-deffp64`: Sets default floating-point precision to 64 bits<br/><br/>
 <a name="o-noimp"></a>`-noIMP`: Disables implicit conversions<br/><br/>
 <a name="o-vertex"></a>`-vertex`: Specifies that the shader to be compiled is the vertex shader stage.<br/><br/>
 <a name="o-fragment"></a>`-fragment`: Specifies that the shader to be compiled is the fragment shader stage.<br/><br/>
